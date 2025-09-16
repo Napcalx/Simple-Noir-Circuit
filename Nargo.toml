@@ -1,0 +1,6 @@
+[package]
+name = "Calc"
+type = "bin"
+authors = ["Alikwe Caleb"]
+
+[dependencies]
